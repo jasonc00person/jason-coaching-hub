@@ -42,5 +42,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."
+  },
+  "overrides": {
+    "nanoid@5.1.6": "5.1.16",
+    "next": {
+      "postcss": "$postcss"
+    }
   }
 }
